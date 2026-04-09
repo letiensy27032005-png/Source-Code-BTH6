@@ -1,0 +1,24 @@
+<h1>STREAMS DEMO</h1>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="/style.css">
+
+<h2>1. Readable Stream</h2>
+<a href="/read-file">Đọc file</a>
+
+<h2>2. Writable Stream</h2>
+<form method="POST" action="/write-file">
+    <input name="data" placeholder="Nhập nội dung"/>
+    <button>Ghi file</button>
+</form>
+
+<h2>3. Transform Stream</h2>
+<form method="POST" action="/transform">
+    <input name="text" />
+    <button>Uppercase</button>
+</form>
+
+<h2>4. Duplex Stream</h2>
+<form method="POST" action="/duplex">
+    <input name="text" />
+    <button>Echo</button>
+</form>

@@ -1,0 +1,54 @@
+/* ===== BODY ===== */
+body {
+    font-family: Arial, sans-serif;
+    background: #3498db;
+    padding: 20px;
+    color: black;
+}
+
+/* ===== TITLE ===== */
+h1 {
+    margin-bottom: 20px;
+}
+
+/* ===== BOX REQUEST ===== */
+.box {
+    background: white;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    width: 600px;
+}
+
+/* ===== JSON HIỂN THỊ ===== */
+pre {
+    background: #f4f4f4;
+    padding: 10px;
+    border-radius: 8px;
+    overflow-x: auto;
+}
+
+button {
+    background: white;          /* nền trắng */
+    color: black;               /* chữ đen */
+    border: 1px solid #ccc;
+    padding: 10px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+button:hover {
+    background: #f1f1f1;
+}
+a.button {
+    display: inline-block;
+    background: white;
+    color: black;
+    padding: 10px 15px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    text-decoration: none;
+    margin-top: 10px;
+    transition: 0.3s;
+}
